@@ -1,0 +1,9 @@
+.env
+run_local.py
+venv
+_pycache_/
+run_local.py
+start.sh
+teste_image.py
+teste.py
+main.py
